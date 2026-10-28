@@ -1,0 +1,3 @@
+## Why do I need to use code?
+
+Computers fundamentally only understand 0s and 1s. Obviously, if humans had to program computers in this manner, nobody would use computers. To make it easier for us, programming languages exist that translate human-readable code into a set of instructions that computers are able to interpret. We use code instead of a completely human language like English because, ideally, code has no ambiguity, and the computer will always interpret code the same way every time it runs. This allows us to compile code into programs, which can be deployed to any computer capable of interpreting the code, and they will run the same way on all these computers.
