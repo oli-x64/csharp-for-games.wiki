@@ -59,3 +59,5 @@ class ExampleClass
 In this example, we **declare** a small class using the `class` keyword. **Keywords** are words that make up the programming language, and C# interprets `class` to mean 'everything inside the following braces is part of a class'. Inside our class, we declare one field by writing the type we want followed by its name, and we also declare two methods which return `int` and `void` respectively.
 
 Code that does things must always be written inside a method. It is important to note that for the code inside the method to run, the method must be called, so right now if we ran this program nothing would happen. However, if we called `ExampleMethod` by running the code `ExampleMethod();`, where the brackets indicate a method call, then the code inside it would execute and it would set `ExampleField`'s value to the result of `ExampleCalculation`. We pass 1 and 2 as parameters, which it then adds together, meaning `ExampleField` should have a value of 3.
+
+## Index
