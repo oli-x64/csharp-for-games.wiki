@@ -61,3 +61,17 @@ In this example, we **declare** a small class using the `class` keyword. **Keywo
 Code that does things must always be written inside a method. It is important to note that for the code inside the method to run, the method must be called, so right now if we ran this program nothing would happen. However, if we called `ExampleMethod` by running the code `ExampleMethod();`, where the brackets indicate a method call, then the code inside it would execute and it would set `ExampleField`'s value to the result of `ExampleCalculation`. We pass 1 and 2 as parameters, which it then adds together, meaning `ExampleField` should have a value of 3.
 
 ## Index
+- **Programming language**: A language that both humans and computers can understand. The computer interprets the written language as a series of logical instructions, and it should always result in the same output on any device.
+- **Program**: A piece of software that computers can execute. Programs are produced by compiling written programming languages into a closed object.
+- **Assembly**: The overarching container a C# program is contained in.
+- **Class**: A container found inside assemblies. Classes contain only members, and never raw code.
+- **Member**: Items found inside classes. Members must be enclosed by a class to exist.
+- **Field**: A member that stores data. Fields can be written to and read from by other parts of the program, but they must always contain data of a specific type.
+- **Method**: A member that stores code. Methods can be called from other parts of the program, and data can be passed into a method through parameters, but the method must always return a specific type.
+- **Return**: The process of returning a value from a method. If a method has a non-void return type, it must return a value. The caller of the method can use this value in other code, if it needs to.
+- **Call**: The process of telling a method to execute. When called, methods run all the code inside them.
+- **Parameter**: Data that can be attached to a method. Each parameter has a specific type. You can kind of think of parameters as fields that only the method can see, and they only last as long as the method is running. If a method has parameters, all of them must be given a value when the method is called.
+- **Statically typed**: Members must have a specific type. All data is annotated with a type that lets the program remove ambiguity.
+- **Type**: A type is like a shape that every member has. The type tells the program what is being represented, and types do not change after compilation into an assembly. Types are not interchangeable, and if a field is of a specific type, you can't assign data of other types to it.
+- **Declare**: Declaration is done with keywords. If something is declared, we are telling the program that we are adding a new class/member. 
+- **Keyword**: Special phrases in the programming language that make up code. Some keywords are used to declare things (such as `class` for class declaration), while others are used for specific actions (such as `return` for returning).
